@@ -1,5 +1,5 @@
 # 🏨 Smart Conversational AI Hotel Recommendation System
-
+🔗 **Live Interactive App:** https://smart-conversational-ai-hotel-recommendation.streamlit.app
 An interactive hybrid hotel and room recommendation web application built with **Python** and **Streamlit**.
 
 ## ✨ Key Features
