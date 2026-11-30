@@ -4,11 +4,6 @@ import sys
 import subprocess
 
 # Auto-launch Streamlit if the user clicks "Run Python File" directly in VS Code
-if __name__ == "__main__" and os.environ.get("HOTEL_APP_RUNNING") != "1":
-    env = os.environ.copy()
-    env["HOTEL_APP_RUNNING"] = "1"
-    subprocess.run([sys.executable, "-m", "streamlit", "run", os.path.abspath(__file__)], env=env)
-    sys.exit(0)
 
 import pandas as pd
 import numpy as np
