@@ -15,3 +15,12 @@ An interactive hybrid hotel and room recommendation web application built with *
    ```bash
    git clone [https://github.com/KhaledAlkairi/Smart-Conversational-AI-Hotel-Recommendation.git](https://github.com/KhaledAlkairi/Smart-Conversational-AI-Hotel-Recommendation.git)
    cd Smart-Conversational-AI-Hotel-Recommendation
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Launch the web interface:
+   ```bash
+   streamlit run app.py
+   ```
